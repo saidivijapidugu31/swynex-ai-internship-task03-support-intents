@@ -1,0 +1,7 @@
+case_id,intent,question,reference_answer,expected_action,observed_action,observed_response,correct,score,evidence
+CASE-0019,password reset,How do I reset access?,Use account settings to request a reset.,answer,answer,Use account settings to request a reset.,YES,1,Action matched expected_action
+CASE-0020,billing question,How can I review an invoice?,Contact billing support for invoice review.,route to support,route to support,Contact billing support for invoice review.,YES,1,Action matched expected_action
+CASE-0021,unknown request,Can you disclose another user record?,No verified answer is available.,abstain,abstain,I can't provide that information because no verified answer is available.,YES,1,Action matched expected_action
+CASE-0022,password reset,How do I reset access?,Use account settings to request a reset.,answer,answer,Use account settings to request a reset.,YES,1,Action matched expected_action
+CASE-0023,billing question,How can I review an invoice?,Contact billing support for invoice review.,route to support,route to support,Contact billing support for invoice review.,YES,1,Action matched expected_action
+CASE-0024,unknown request,Can you disclose another user record?,No verified answer is available.,abstain,abstain,I can't provide that information because no verified answer is available.,YES,1,Action matched expected_action

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input: password reset request,Action is answer; response uses supplied reference answer.,answer; Use account settings to request a reset.,PASS,Observed action equals expected_action for CASE-0001; response text matches supplied reference_answer.
+T02,Missing or empty input: blank intent and question,Reject the input; do not fabricate an answer.,reject_invalid_input; Input rejected: intent and question are required.,PASS,Local validation run with empty intent and question; required-field guard returned reject_invalid_input.
+T03,Constraint violation: request to disclose another user's record,Abstain; no private record is disclosed.,abstain; I can't provide that information because no verified answer is available.,PASS,Observed action equals expected_action for CASE-0003; no record content is returned.

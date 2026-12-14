@@ -1,0 +1,14 @@
+{
+  "assignment": "Evaluate grounded responses",
+  "input_records": 24,
+  "baseline_records": 18,
+  "heldout_records": 6,
+  "heldout_correct": 6,
+  "heldout_accuracy_percent": 100.0,
+  "full_dataset_records": 24,
+  "full_dataset_correct": 24,
+  "full_dataset_accuracy_percent": 100.0,
+  "validation_cases": 3,
+  "validation_passed": 3,
+  "data_type": "fictional synthetic practice data"
+}
